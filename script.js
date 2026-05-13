@@ -34,8 +34,8 @@ document.addEventListener('DOMContentLoaded', function() {
     if (heroName) {
         heroName.style.opacity = '0';
         heroName.style.webkitTextFillColor = 'transparent';
-        heroName.style.background = 'linear-gradient(135deg, #667eea, #764ba2, #f093fb, #667eea, #4facfe, #00f2fe)';
-        heroName.style.backgroundSize = '400% 400%';
+        heroName.style.background = 'linear-gradient(135deg, #F97316, #EA580C, #FB923C, #F97316)';
+        heroName.style.backgroundSize = '200% 200%';
         heroName.style.webkitBackgroundClip = 'text';
         heroName.style.backgroundClip = 'text';
     }
@@ -307,7 +307,7 @@ backToTopButton.style.cssText = `
     right: 30px;
     width: 50px;
     height: 50px;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #F97316 0%, #EA580C 100%);
     color: white;
     border: none;
     border-radius: 50%;
