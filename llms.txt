@@ -1,0 +1,20 @@
+# Kiran Sonawane
+
+> Senior DevOps Engineer based in Pune, India, with 5+ years of experience in cloud infrastructure and deployment automation across AWS, Azure and Google Cloud.
+
+## Portfolio
+- [Professional profile](https://kiransonawane.netlify.app/): Senior DevOps Engineer in Pune, Maharashtra, India.
+- [Work experience](https://kiransonawane.netlify.app/#experience): Five roles and 14 project descriptions.
+- [Technical skills](https://kiransonawane.netlify.app/#skills): Cloud platforms, container orchestration, CI/CD, observability and AI deployment.
+- [Certifications and training](https://kiransonawane.netlify.app/#certifications): AWS, GitHub and Cisco, with dates where available.
+- [Resume (PDF)](https://kiransonawane.netlify.app/Kiran_Sonawane_Resume.pdf): Employment history and technical experience.
+
+## Selected projects
+- [Koza](https://kiransonawane.netlify.app/#koza): AWS infrastructure provisioned with Terraform and deployments to ECS Fargate.
+- [Immilytics](https://kiransonawane.netlify.app/#immilytics): Azure workspaces with identity and access controls.
+- [Perry Ellis](https://kiransonawane.netlify.app/#perry-ellis): Google Kubernetes Engine, Cloud SQL and Vertex AI for a customer service voice assistant.
+- [OpsRabbit](https://kiransonawane.netlify.app/#opsrabbit): Container deployment for an AI operations assistant.
+
+## Enquiries
+- [Frequently asked questions](https://kiransonawane.netlify.app/#faq): DevOps work, Kubernetes deployments and remote availability.
+- [Contact Kiran](https://kiransonawane.netlify.app/#contact): Roles and freelance work in Pune, Mumbai and remotely across India.
